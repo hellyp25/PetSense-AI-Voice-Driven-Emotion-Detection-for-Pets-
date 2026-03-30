@@ -1,0 +1,25 @@
+Dataset-link
+
+Audio cats and dog:
+https://www.kaggle.com/datasets/mmoreaux/audio-cats-and-dogs
+
+Sounds of animal:
+https://www.kaggle.com/datasets/ouaraskhelilrafik/tp-02-audio
+
+Dog voice emotion dataset:
+https://www.kaggle.com/datasets/shivarao100/dog-voice-emotion-dataset
+
+Cat Sound Classification Dataset:
+https://www.kaggle.com/datasets/yagtapandeya/cat-sound-classification-dataset
+
+Cat Meow Classification:
+https://www.kaggle.com/datasets/andrewmvd/cat-meow-classification
+
+Dogs versus Cats Audio Dataset:
+https://doi.org/10.6084/m9.figshare.20219408
+
+Speech Project:
+https://drive.google.com/drive/folders/108EpFg4yxiFk_xw8l3lt5kXNb9g6XiDN
+
+Speak Like a dog:
+https://drive.google.com/drive/folders/1TmG1yjc0_RLUX7U0ZJGLPVWkAwiSkSWY
